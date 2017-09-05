@@ -5,7 +5,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2017)!
 
 
 **Other Resources**
-* Practice with the command line [here](https://www.codecademy.com/learn).
+* Code Academy has great tutorials [here](https://www.codecademy.com/learn).
 
 HTML
 * [HTML Tags Reference List](http://htmldog.com/references/html/tags/)
