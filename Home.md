@@ -5,6 +5,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2017)!
 * [Class 2](https://docs.google.com/presentation/d/1JY77CuIaVCdIbq0tCslzb63fkukX-jnMd6cexxexLE8/edit?usp=sharing): Git/Github & How to set up an HTML webpage
 * [Class 3](https://docs.google.com/presentation/d/18Y-3RXhJug7NsRwkHYvbg9AdCSf0tRHI11kS_48rbsI/edit?usp=sharing): Everything you ever wanted to know about HTML
 * [Class 4](https://docs.google.com/presentation/d/10LULoL3QU0L69Oc504LaSnZbwaiUFkmjRWzLbLmOnF4/edit?usp=sharing): CSS Basics Part I
+* [Class 5](https://docs.google.com/presentation/d/1Vo9HI2eKpNRHb5Zf7N00VDqrM0ym344Dsn2L-zhPdGA/edit?usp=sharing): CSS Basics Part II: The Box Model
 
 
 **Other Resources**
