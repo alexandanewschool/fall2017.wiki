@@ -7,6 +7,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2017)!
 * [Class 4](https://docs.google.com/presentation/d/10LULoL3QU0L69Oc504LaSnZbwaiUFkmjRWzLbLmOnF4/edit?usp=sharing): CSS Basics Part I
 * [Class 5](https://docs.google.com/presentation/d/1Vo9HI2eKpNRHb5Zf7N00VDqrM0ym344Dsn2L-zhPdGA/edit?usp=sharing): CSS Basics Part II: The Box Model
 * [Class 6](https://docs.google.com/presentation/d/1_7Q678rpPdc7CVJbuA5r5jd3GCGsR2yaaKy1yNtYw_I/edit?usp=sharing): Responsive Design using CSS
+* [Class 8](https://docs.google.com/presentation/d/1jXBBSMhx-EuRDvQhnMQKf8johAztefbn3ZsqLioENqQ/edit?usp=sharing): CSS Frameworks
 
 
 **Other Resources**
