@@ -11,7 +11,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2017)!
 * [Class 9](https://docs.google.com/presentation/d/1WtEEh3VoB3gIbSaAUGnc_3W0Zcmf2S8Ga9m-ZCfDNTM/edit?usp=sharing): Beginner Javascript
 * [Class 10](https://docs.google.com/presentation/d/1r1PUw7dejvD1GOOuvSu5yn5UfciJ1G1T9YdDoxJA6us/edit?usp=sharing): Advanced Javascript
 * [Class 11](https://docs.google.com/presentation/d/10uP0A_6hITyfZB3mq_Yn8SqjMt4P79YBFObYV1ldd7Y/edit?usp=sharing): Wireframing
-* [Class 12](https://docs.google.com/presentation/d/15sW4L5V1FQdc29YIjweWdy49-zA2kafluwdLQdbQB1k/edit?usp=sharing):jQuery 
+* [Class 12](https://docs.google.com/presentation/d/15sW4L5V1FQdc29YIjweWdy49-zA2kafluwdLQdbQB1k/edit?usp=sharing): jQuery 
 
 
 **Other Resources**
